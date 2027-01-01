@@ -1,0 +1,15 @@
+{
+    "uuid": "nepali-calendar@tithinep",
+    "name": "Nepali Calendar",
+    "description": "Today's Bikram Sambat date in the top bar, with a Nepali month calendar, the day's tithi and panchang, and coming holidays.",
+    "version-name": "1.0",
+    "shell-version": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51"
+    ]
+}
